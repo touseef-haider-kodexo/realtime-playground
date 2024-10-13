@@ -3,12 +3,12 @@
   "name": "realtime-playground-agent",
   "type": "module",
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "clean": "rm -rf dist",
     "clean:build": "pnpm clean && pnpm build",
     "lint": "eslint -f unix \"src/**/*.ts\"",
-    "dev": "pnpm exec tsx playground_agent.ts dev",
-    "start": "pnpm exec tsx playground_agent.ts start",
+    "dev": "node init && pnpm exec tsx playground_agent.ts dev",
+    "start": "node init && pnpm exec tsx playground_agent.ts start",
     "format:check": "prettier --check \"**/*.{ts,tsx,md,json}\"",
     "format:write": "prettier --write \"**/*.{ts,tsx,md,json}\""
   },
